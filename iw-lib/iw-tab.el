@@ -49,7 +49,7 @@
   (other-window 1)
   (split-window-below -15)
   (other-window 1)
-  (eshell t)
+  (ghostel t)
   (cd directory)
   (other-window 1))
 

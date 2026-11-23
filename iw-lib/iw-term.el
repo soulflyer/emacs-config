@@ -24,6 +24,13 @@
 
 ;;; Code:
 
+(use-package exec-path-from-shell
+  :ensure t
+  :config
+  (exec-path-from-shell-initialize)
+  (setq exec-path-from-shell-variables '("PATH" "MANPATH" "PS1START" "PS1COLOUR")))
+
+
 (use-package vterm
   :ensure t
   :commands vterm

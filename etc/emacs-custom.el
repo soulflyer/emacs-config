@@ -181,6 +181,7 @@
  '(org-agenda-compact-blocks t)
  '(org-agenda-show-all-dates nil)
  '(org-attach-use-inheritance t)
+ '(org-babel-lilypond-commands '("/usr/bin/lilypond" "open" "open"))
  '(org-download-timestamp "")
  '(org-modern-block-name t)
  '(org-modern-label-border nil)
@@ -195,32 +196,33 @@
                      ascii-art-to-unicode auto-compile auto-complete
                      back-button banner-comment beacon bln-mode
                      browse-kill-ring burly clj-refactor
-                     cljstyle-format consult counsel-dash
-                     counsel-projectile counsel-web dashboard delight
-                     dired-efap dired-ranger direnv dynamic-spaces
-                     elpy emms eshell-git-prompt expand-region
-                     face-explorer flycheck-clojure
-                     flyspell-correct-avy-menu free-keys fretboard
-                     git-gutter git-modes git-timemachine gnu-apl-mode
-                     google-translate goto-char-preview
-                     goto-last-change haskell-mode helpful
-                     highlight-context-line highlight-indent-guides
-                     hl-todo howdoyou hyperspace ibuffer-git
-                     impatient-showdown inf-clojure iregister
-                     js-comint jump-char lively lorem-ipsum lsp-ivy
-                     lsp-origami lsp-treemacs lsp-ui lyrics magit
-                     make-color marginalia multi-vterm
-                     multiple-cursors neil nov nvm ob-async openwith
-                     orderless org-appear org-attach-screenshot
-                     org-contrib org-download org-journal org-modern
-                     org-noter-pdftools org-pdftools org-superstar
-                     palimpsest pdf-tools persistent-scratch prog-fill
-                     rainbow-delimiters rainbow-mode register-list
-                     ripgrep shackle smartparens string-inflection sx
-                     tide ts-comint typescript-mode
-                     underline-with-char undo-tree unidecode unison
-                     verb vertico visible-mark visual-ascii-mode
-                     visual-regexp web-mode xwwp zetteldeft zygospore))
+                     cljstyle-format consult consult-ghostel
+                     counsel-dash counsel-projectile counsel-web
+                     dashboard delight dired-efap dired-ranger direnv
+                     dynamic-spaces emms eshell-git-prompt
+                     exec-path-from-shell expand-region face-explorer
+                     flycheck-clojure flyspell-correct-avy-menu
+                     free-keys fretboard ghostel git-gutter git-modes
+                     git-timemachine gnu-apl-mode google-translate
+                     goto-char-preview goto-last-change haskell-mode
+                     helpful highlight-context-line
+                     highlight-indent-guides hl-todo howdoyou
+                     hyperspace ibuffer-git impatient-showdown
+                     inf-clojure iregister js-comint jump-char lively
+                     lorem-ipsum lsp-ivy lsp-origami lsp-treemacs
+                     lsp-ui lyrics magit make-color marginalia
+                     multi-vterm multiple-cursors neil nov nvm
+                     ob-async openwith orderless org-appear
+                     org-attach-screenshot org-contrib org-download
+                     org-journal org-modern org-noter-pdftools
+                     org-pdftools org-superstar palimpsest pdf-tools
+                     persistent-scratch prog-fill rainbow-delimiters
+                     rainbow-mode register-list ripgrep shackle
+                     smartparens string-inflection sx tide ts-comint
+                     typescript-mode underline-with-char undo-tree
+                     unidecode unison verb vertico visible-mark
+                     visual-ascii-mode visual-regexp web-mode xwwp
+                     zetteldeft zygospore))
  '(projectile-globally-unignored-files nil)
  '(projectile-indexing-method 'alien)
  '(safe-local-variable-values

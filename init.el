@@ -100,7 +100,7 @@
 (require 'iw-mouse)
 (require 'iw-multiple-cursors)
 (require 'iw-projectile)
-(require 'iw-python)
+;;(require 'iw-python)
 (require 'iw-rainbow-delimiters)
 (require 'iw-rainbow-mode)
 (require 'iw-smartparens)
