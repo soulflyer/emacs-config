@@ -37,6 +37,7 @@ Keys supported:
        (define-key tmap [right] (lmb (enlarge-window-horizontally 1)))
        tmap) 't)))
 
+;; This temporarily deletes other windows
 (use-package zygospore
   :ensure t)
 

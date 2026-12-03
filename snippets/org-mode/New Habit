@@ -1,0 +1,8 @@
+# key: New
+# name: New Habit
+# --
+* TODO [#I] $1
+SCHEDULED: <$2 .+10d>
+:PROPERTIES:
+:STYLE:    habit
+:END:

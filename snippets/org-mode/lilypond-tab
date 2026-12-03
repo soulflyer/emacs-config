@@ -1,0 +1,12 @@
+# -*- mode: snippet -*-
+# name: lilypond-tab
+# key: lilypond
+# --
+#+begin_src lilypond :file "$1.png"
+  \version "2.24.4"
+  \new TabStaff{e, e, d'8\3 g\4 e4\5 g, e, d8\5 cis g, e,}
+#+end_src
+
+#+begin_src shell
+convert $1.png -negate $1.png
+#+end_src

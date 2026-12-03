@@ -34,10 +34,10 @@
         ;; but this doesn't work.
         ("\.org"
          (display-buffer-reuse-mode-window)
-         (mode . (deft-mode org-mode lyrics-show-mode emms-browser-mode)))
+         (mode . (deft-mode org-mode lyrics-show-mode)))
         ("\.pdf"
          (display-buffer-reuse-mode-window)
-         (mode . (deft-mode org-mode lyrics-show-mode emms-browser-mode)))
+         (mode . (deft-mode org-mode lyrics-show-mode)))
         ("EMMS-TAGS"
          (display-buffer-reuse-mode-window)
          (mode . (deft-mode org-mode lyrics-show-mode emms-browser-mode)))
